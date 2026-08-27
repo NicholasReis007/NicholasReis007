@@ -1,16 +1,31 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou o Nícolas Reis 👋</h1>
 
-<!--
-**NicholasReis007/NicholasReis007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">DevOps</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  🎓 Em busca de uma oportunidade como <b>estagiário</b> ou <b>desenvolvedor júnior</b><br>
+  💻 Apaixonado por criar soluções web funcionais e bem construídas, do design à lógica do servidor<br>
+  📚 Sempre estudando e me aprimorando para entregar um código cada vez melhor<br>
+  🤝 Aberto a novos desafios e oportunidades de aprendizado
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br>
+
+## 🚀 Tecnologias
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
+
+<br>
+
+## 📫 Contato
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nicolasfreis" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+</p>
